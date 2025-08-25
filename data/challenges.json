@@ -1,0 +1,55 @@
+[
+  {
+    "id": "chal1",
+    "title": "Tokyo",
+    "description": "Take the flag from machine",
+    "category": "Web",
+    "base_score": 300,
+    "difficulty": "Easy",
+    "visible": true,
+    "solves": 1,
+    "requires": [],
+    "hints": [],
+    "flags": [
+      {
+        "id": "63a1b210-bdfa-4e3d-aeec-763c7650cec9",
+        "type": "dynamic",
+        "base_flag": "flag{byt3_w4s_h3r3_4ll_4l0ng}"
+      },
+      {
+        "id": "69b64cd2-7e2a-4613-9015-018cfda4ceca",
+        "type": "dynamic",
+        "base_flag": "flag{w3lc0m3_t0_m1dn1ght_c4f3}"
+      },
+      {
+        "id": "175fb68d-9b0a-4613-ac23-46032927afcd",
+        "type": "dynamic",
+        "base_flag": "flag{th3_m3nu_h1d3s_s3cr3ts}"
+      },
+      {
+        "id": "832764c8-0b9f-4aca-86bd-3ad534c3970f",
+        "type": "dynamic",
+        "base_flag": "flag{m4n4g3r_kn0ws_th3_tr4d3}"
+      }
+    ]
+  },
+  {
+    "id": "web1",
+    "title": "pwnster",
+    "description": "s",
+    "category": "Web",
+    "base_score": 2345,
+    "difficulty": "Easy",
+    "visible": true,
+    "solves": 0,
+    "requires": [],
+    "hints": [],
+    "flags": [
+      {
+        "id": "e8c1d96c-f3b9-4577-ba77-70ed8ee1e592",
+        "type": "static",
+        "flag": "dsfgh"
+      }
+    ]
+  }
+]
